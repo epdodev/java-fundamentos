@@ -1,27 +1,94 @@
-# Java Fundamentos
+# ☕ Java Fundamentos
 
-Proyecto donde iré desarrollando los ejercicios y conceptos de Java como parte de mi plan de aprendizaje
+Repositorio donde desarrollo los ejercicios y conceptos fundamentales de Java como parte de mi plan de aprendizaje para convertirme en desarrollador de software.
 
-## Objetivos
+---
 
-- Aprender los fundamentos de Java.
+## 🎯 Objetivos
+
+- Aprender los fundamentos del lenguaje Java.
 - Resolver ejercicios prácticos.
-- Documentar mi progreso.
-- Aplicar buenas prácticas desde el inicio.
+- Aplicar buenas prácticas de programación.
+- Documentar el proceso de aprendizaje.
+- Construir una base sólida para proyectos futuros.
 
-## Contenido actual
+---
+
+## 📚 Contenido
+
+### Módulo 00 - Introducción
 
 - Estructura básica de un programa Java.
-- Uso `System.out.println()`.
-- Primer programa de presentación.
+- Método `main`.
+- Uso de `System.out.println()`.
 
-## Tecnologías
+### Módulo 01 - Variables y tipos de datos
 
-- Java
+- Variables.
+- Tipos de datos primitivos.
+- Tipo `String`.
+- Operaciones aritméticas.
+- Declaración e inicialización de variables.
+
+### Módulo 02 - Entrada de datos
+
+- Clase `Scanner`.
+- `nextLine()`
+- `nextInt()`
+- `nextDouble()`
+- Interacción con el usuario.
+
+### Módulo 03 - Estructuras de control
+
+- `if`
+- `if - else`
+- `if - else if`
+- Operadores relacionales.
+- Operadores lógicos (`&&`, `||`, `!`).
+
+---
+
+## 📁 Estructura del proyecto
+
+```text
+JAVA-FUNDAMENTOS/
+│
+├── assets/
+├── docs/
+├── src/
+│   ├── modulo00/
+│   ├── modulo01/
+│   ├── modulo02/
+│   └── modulo03/
+├── tests/
+├── .editorconfig
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🚀 Tecnologías
+
+- Java 21
 - Git
-- Github
+- GitHub
 - Visual Studio Code
 
-## Autor
+---
 
-Victor Moran
+## 📈 Progreso
+
+- ✅ Módulo 00
+- ✅ Módulo 01
+- ✅ Módulo 02
+- ✅ Módulo 03
+- ⏳ Próximo: Módulo 04
+
+---
+
+## 👨‍💻 Autor
+
+**Victor Moran**
+
+Estudiante de Ingeniería en Software.

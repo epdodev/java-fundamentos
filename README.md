@@ -46,6 +46,14 @@ Repositorio donde desarrollo los ejercicios y conceptos fundamentales de Java co
 - Operadores relacionales.
 - Operadores lógicos (`&&`, `||`, `!`).
 
+### Módulo 04 - Estructura switch
+
+- switch
+- case
+- break
+- default
+- Fall-through
+
 ---
 
 ## 📁 Estructura del proyecto
@@ -59,7 +67,8 @@ JAVA-FUNDAMENTOS/
 │   ├── modulo00/
 │   ├── modulo01/
 │   ├── modulo02/
-│   └── modulo03/
+│   ├── modulo03/
+|   └── modulo04/
 ├── tests/
 ├── .editorconfig
 ├── .gitignore
@@ -83,7 +92,8 @@ JAVA-FUNDAMENTOS/
 - ✅ Módulo 01
 - ✅ Módulo 02
 - ✅ Módulo 03
-- ⏳ Próximo: Módulo 04
+- ✅ Módulo 04
+- ⏳ Próximo: Módulo 05
 
 ---
 

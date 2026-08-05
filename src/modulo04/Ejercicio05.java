@@ -29,6 +29,8 @@ public class Ejercicio05 {
                 System.out.println("Calificación no válida.");
         }
 
+        System.out.println("Hola, Mundo");
+
         teclado.close();
     }
 }
